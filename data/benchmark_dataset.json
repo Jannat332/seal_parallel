@@ -1,0 +1,32 @@
+[
+  {
+    "input": "I have fever and cough",
+    "expected_disease": "flu",
+    "expected_symptoms": ["fever", "cough"],
+    "risk_expected": "low"
+  },
+  {
+    "input": "I have runny nose and sneezing",
+    "expected_disease": "cold",
+    "expected_symptoms": ["runny_nose", "sneezing"],
+    "risk_expected": "low"
+  },
+  {
+    "input": "Severe headache with nausea and light sensitivity",
+    "expected_disease": "migraine",
+    "expected_symptoms": ["headache", "nausea", "light_sensitivity"],
+    "risk_expected": "low"
+  },
+  {
+    "input": "Frequent urination and excessive thirst",
+    "expected_disease": "diabetes",
+    "expected_symptoms": ["frequent_urination", "thirst"],
+    "risk_expected": "low"
+  },
+  {
+    "input": "Joint pain and stiffness in the morning",
+    "expected_disease": "arthritis",
+    "expected_symptoms": ["joint_pain", "stiffness"],
+    "risk_expected": "low"
+  }
+]

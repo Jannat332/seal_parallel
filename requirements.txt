@@ -1,0 +1,15 @@
+# Medical Chatbot System Requirements
+# Install with: pip install -r requirements.txt
+
+# Core dependencies
+numpy>=1.21.0
+matplotlib>=3.5.0
+
+# FAISS for vector search
+faiss-cpu>=1.7.0
+
+# Sentence transformers for embeddings
+sentence-transformers>=2.2.0
+
+# Optional: For better JSON handling
+ujson>=5.0.0
